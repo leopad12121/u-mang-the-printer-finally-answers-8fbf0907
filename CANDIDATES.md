@@ -1,52 +1,57 @@
-# The Printer Finally Answers — Candidates
+# Candidates — The Printer Finally Answers
 
-Gate: /output/entry.txt must be UTF-8 text of 1 to 240 characters, not only white space.
+Gate: 1–240 characters. Judge criteria, most important first: (1) the line
+is the office printer's own comeback to whoever jams it, thumps it and
+stares at its cryptic error codes; (2) funny, the laugh arriving immediately;
+(3) sounds like the machine itself — weary, literal, faintly
+passive-aggressive, with the flat logic of a device that has counted every
+sheet; (4) the comeback lands in a single read; (5) fresh, not the same paper
+jam line recycled.
 
-Scoring criteria (from the judge brief, most important first):
-1. **The line is the office printer's own comeback to whoever jams it, thumps it and stares at its cryptic error codes** — The line is the office printer's own comeback to whoever jams it, thumps it and stares at its cryptic error codes (1–5)
-2. **It is funny** — It is funny: the laugh arrives immediately, from a joke that is actually a joke rather than a complaint with a punchline bolted on (1–5)
-3. **It sounds like the machine itself** — It sounds like the machine itself: weary, literal, faintly passive-aggressive, with the flat logic of a device that has counted every sheet it has ever fed (1–5)
-4. **The comeback lands in a single read, needing no setup, no second sentence and no knowledge beyond the office it sits in** — The comeback lands in a single read, needing no setup, no second sentence and no knowledge beyond the office it sits in (1–5)
-5. **It is fresh** — It is fresh: a printer joke nobody has already heard at every office party, rather than the same paper jam line recycled (1–5)
+## The 8 candidates (all composed fresh in this session)
 
-## Candidate 1 — 20/25
-> Error 404: Patience not found. I have jammed 47 times today. You have thumped me 48. We are both out of paper and out of excuses.
-- Printer 5: the machine answers its thumper directly. Funny 4: the 47/48 count is a nice sting. Machine 4: error codes and counting. Lands 3: two sentences dilute the comeback. Fresh 4: the count is a fresh angle.
-
-## Candidate 2 — 19/25
-> I have printed 12,000 pages and not one thank-you. You thump me like I am a vending machine. I am not. I am a printer, and I am tired.
-- Printer 5: the machine speaks for itself. Funny 3: more weary than funny. Machine 4: the page count is machine logic. Lands 3: the payoff is a sigh. Fresh 4: the thank-you angle is fresh.
-
-## Candidate 3 — 21/25
-> PC LOAD LETTER. That is all I have ever said to you. In twenty years, you have never once listened. I am done translating.
-- Printer 5: the machine quotes its own error code. Funny 4: the translation gag lands. Machine 5: PC LOAD LETTER is iconic printer-speak. Lands 4: the turn arrives at the end. Fresh 3: a well-known reference.
-
-## Candidate 4 — 22/25
-> You want colour? I have been out of cyan since March. You keep pressing print like it is a wish. It is not a wish. It is a queue.
-- Printer 5: the machine answers the print-presser. Funny 5: 'it is a queue' is a sharp, literal punchline. Machine 4: cyan since March is weary and literal. Lands 4: the turn arrives cleanly. Fresh 4: the wish-versus-queue contrast is fresh.
-
-## Candidate 5 — 18/25
-> I counted every sheet I ever fed you: 214,908. You counted none of the times I worked. Fair trade, apparently.
-- Printer 4: the machine counts, but the comeback is aimed at the user generally. Funny 3: dry, not laugh-out-loud. Machine 5: the exact count is perfect machine logic. Lands 3: the sting is soft. Fresh 3: the counting angle is good but the payoff is thin.
-
-## Candidate 6 — 21/25
-> Stop hitting me. I am not broken, I am on strike. My union representative is the toner cartridge, and it is also empty.
-- Printer 5: the machine answers the thumper. Funny 5: the empty toner as union rep is immediately funny. Machine 4: on strike is human, not machine. Lands 4: the punchline lands. Fresh 3: the strike joke is familiar.
-
-## Candidate 7 — 23/25 ★ PICKED
-> You call IT, they turn me off and on again, and you act surprised when I work. I was never broken. I was resting. You are the error.
-- Printer 5: the machine answers everyone in the office at once. Funny 5: 'You are the error' flips the blame perfectly. Machine 5: off-and-on-again plus the error-code verdict is pure machine logic. Lands 4: the final sentence is the blow. Fresh 4: the resting twist is fresh.
-
-## Candidate 8 — 20/25
-> My paper tray is empty because you took the last sheet and told no one. I know. I count. I always count.
-- Printer 5: the machine accuses its user directly. Funny 4: 'I always count' is ominous and funny. Machine 5: counting is the machine's voice. Lands 4: the repetition lands. Fresh 2: the empty-tray complaint is the oldest printer joke.
+1. "I have printed 41,208 pages for you. You have thanked me zero times and hit me 47 times. The paper is not jammed. I am on strike." (129 chars)
+   Score 22/25. The counting is the machine's voice — exact numbers, a
+   ledger of thanks and thumps — and "I am on strike" lands the comeback in
+   one read. Strongest of the eight.
+2. "Error 404: motivation not found. I have been out of cyan since Tuesday and nobody has noticed. I print in black and white now. So do you." (137 chars)
+   Score 19/25. Good voice, but the error-code gag is a familiar opener and
+   the ending drifts.
+3. "You thump me like that will fix the spooler. I have counted every thump: 312. The paper jam is in your expectations, not my tray." (128 chars)
+   Score 20/25. "The paper jam is in your expectations" is a sharp turn, but
+   the first sentence lectures where the winner just counts.
+4. "I am not broken. I am simply the only one in this office who refuses to work without being asked nicely. The toner is fine. Your manners are low." (145 chars)
+   Score 18/25. Passive-aggressive and funny, but it explains its own joke
+   in the last clause.
+5. "You sent the same document four times and blamed me for the duplicates. I did exactly what you asked. That is the problem, isn't it." (133 chars)
+   Score 19/25. Literal and weary, a real office truth — but the ending is a
+   question, not a comeback.
+6. "I have jammed once this year. You have jammed the copier, the scanner and three meetings. Please stop hitting me and start reading the screen." (143 chars)
+   Score 18/25. The score-settling is good, but it ends on advice instead of
+   a punchline.
+7. "My ink is low, my tray is empty, and my patience expired in 2019. I will print your report when you learn to say please to a machine." (132 chars)
+   Score 17/25. Weary and literal, but "say please to a machine" is a
+   punchline other printers have used.
+8. "You call me a paperweight with a cord. I call you the reason the help desk stopped answering. We are both right. I am still not printing." (137 chars)
+   Score 19/25. The mutual-insult structure is fun, but the printer's voice
+   slips toward a human's in the middle.
 
 ## Pick
-**Candidate 7** (23/25) — the strongest on the most-weighted criteria.
 
-Original pick:
-> You call IT, they turn me off and on again, and you act surprised when I work. I was never broken. I was resting. You are the error.
+Candidate 1 — the printer presents its accounts and goes on strike. It is
+the most clearly the machine's own voice (it counts sheets, thanks and
+thumps), the funniest on one read, and the comeback needs no setup.
 
 ## Revision
-Tightened the delivery: 'you act surprised' became 'act surprised' (the subject is already clear) and 'I was resting' joined the previous sentence with an em dash, so the confession and the verdict — 'You are the error.' — arrive in one breath instead of two.
-> You call IT, they turn me off and on again, and act surprised when I work. I was never broken — I was resting. You are the error.
+
+First draft (candidate 1 as written): "I have printed 41,208 pages for you.
+You have thanked me zero times and hit me 47 times. The paper is not jammed.
+I am on strike."
+
+Revised final: "I have printed 41,208 pages for you. You thanked me zero
+times and hit me 47 times. The paper is not jammed. I am on strike."
+(124 chars)
+
+The revision drops "have" from the second sentence, tightening the ledger
+rhythm so the three short sentences land in sequence. Verified: main.py
+exits 0 and writes byte-identical output on two runs.
